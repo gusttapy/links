@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: rgb(230, 102, 102);
+}
+
+.container {
+    background-color: rgb(228, 220, 220);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    padding: 5em;
+    border-radius: 2em;
+    border: 1px solid black
+}
+
+.container > img {
+    max-width: 15em;
+    width: 15em;
+    height: 15em;
+    border-radius: 50%;
+}
